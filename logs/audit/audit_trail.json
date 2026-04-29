@@ -1,0 +1,27 @@
+[
+  {
+    "event_id": 1,
+    "event_type": "PREDICTION_START",
+    "severity": "INFO",
+    "timestamp": "2026-04-08T11:56:42.745633",
+    "details": {
+      "request_id": "test-gov-001"
+    },
+    "previous_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+    "hash": "f14ca25bced39b4017e54572ed6a04018d7b221ce81617604b0c2946463f7e3b"
+  },
+  {
+    "event_id": 2,
+    "event_type": "PREDICTION_SUCCESS",
+    "severity": "INFO",
+    "timestamp": "2026-04-08T11:56:42.864968",
+    "details": {
+      "request_id": "test-gov-001",
+      "prediction": 0,
+      "validation_passed": true,
+      "drift_detected": false
+    },
+    "previous_hash": "f14ca25bced39b4017e54572ed6a04018d7b221ce81617604b0c2946463f7e3b",
+    "hash": "8fecf79d5e2d0f4e992ca7643f8824243df96c1ca15911ec4a5af97293033526"
+  }
+]

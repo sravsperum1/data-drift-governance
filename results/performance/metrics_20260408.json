@@ -1,0 +1,107 @@
+[
+  {
+    "timestamp": "2026-04-08T11:56:42.808764",
+    "prediction": 0,
+    "probability": 0.0,
+    "confidence": 1.0,
+    "validation_passed": true
+  },
+  {
+    "timestamp": "2026-04-08T12:09:59.497714",
+    "prediction": 0,
+    "probability": 0.0,
+    "confidence": 1.0,
+    "validation_passed": true
+  },
+  {
+    "timestamp": "2026-04-08T12:10:00.599949",
+    "prediction": 0,
+    "probability": 0.0,
+    "confidence": 1.0,
+    "validation_passed": true
+  },
+  {
+    "timestamp": "2026-04-08T12:10:01.774008",
+    "prediction": 0,
+    "probability": 0.0,
+    "confidence": 1.0,
+    "validation_passed": true
+  },
+  {
+    "timestamp": "2026-04-08T12:10:02.900943",
+    "prediction": 0,
+    "probability": 0.0,
+    "confidence": 1.0,
+    "validation_passed": true
+  },
+  {
+    "timestamp": "2026-04-08T12:10:04.021503",
+    "prediction": 0,
+    "probability": 0.0,
+    "confidence": 1.0,
+    "validation_passed": true
+  },
+  {
+    "timestamp": "2026-04-08T12:10:05.130926",
+    "prediction": 0,
+    "probability": 0.0,
+    "confidence": 1.0,
+    "validation_passed": true
+  },
+  {
+    "timestamp": "2026-04-08T12:10:06.237047",
+    "prediction": 0,
+    "probability": 0.0,
+    "confidence": 1.0,
+    "validation_passed": true
+  },
+  {
+    "timestamp": "2026-04-08T12:10:07.386547",
+    "prediction": 0,
+    "probability": 0.0,
+    "confidence": 1.0,
+    "validation_passed": true
+  },
+  {
+    "timestamp": "2026-04-08T12:10:08.496971",
+    "prediction": 0,
+    "probability": 0.0,
+    "confidence": 1.0,
+    "validation_passed": true
+  },
+  {
+    "timestamp": "2026-04-08T12:10:09.641118",
+    "prediction": 0,
+    "probability": 0.0,
+    "confidence": 1.0,
+    "validation_passed": true
+  },
+  {
+    "timestamp": "2026-04-08T12:33:01.495387",
+    "prediction": 0,
+    "probability": 0.0,
+    "confidence": 1.0,
+    "validation_passed": true
+  },
+  {
+    "timestamp": "2026-04-08T12:35:26.998044",
+    "prediction": 1,
+    "probability": 1.0,
+    "confidence": 1.0,
+    "validation_passed": true
+  },
+  {
+    "timestamp": "2026-04-08T12:35:45.939459",
+    "prediction": 0,
+    "probability": 0.0,
+    "confidence": 1.0,
+    "validation_passed": true
+  },
+  {
+    "timestamp": "2026-04-08T12:36:00.893880",
+    "prediction": 1,
+    "probability": 1.0,
+    "confidence": 1.0,
+    "validation_passed": true
+  }
+]

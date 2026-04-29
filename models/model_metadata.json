@@ -1,0 +1,43 @@
+{
+  "model_name": "Quadratic Discriminant Analysis",
+  "model_type": "QuadraticDiscriminantAnalysis",
+  "f1_score": 0.5104719352136274,
+  "n_features": 37,
+  "features": [
+    "LIMIT_BAL",
+    "SEX",
+    "AGE",
+    "PAY_0",
+    "PAY_2",
+    "PAY_3",
+    "PAY_4",
+    "PAY_5",
+    "PAY_6",
+    "BILL_AMT1"
+  ],
+  "target_column": "DEFAULT",
+  "training_date": "2026-03-13T14:07:17.261134",
+  "random_state": 42,
+  "model_performance": {
+    "accuracy": 0.7662666666666667,
+    "precision": 0.4755463059313215,
+    "recall": 0.5509342977697408,
+    "f1_score": 0.5104719352136274,
+    "roc_auc": 0.7358377039775881,
+    "accuracy_mean": 0.7664648,
+    "accuracy_ci_lower": 0.7572,
+    "accuracy_ci_upper": 0.77607,
+    "precision_mean": 0.4743815470211655,
+    "precision_ci_lower": 0.4520727774338752,
+    "precision_ci_upper": 0.49554985349904157,
+    "recall_mean": 0.5499552949161489,
+    "recall_ci_lower": 0.5251141826923077,
+    "recall_ci_upper": 0.5730758038702167,
+    "f1_score_mean": 0.5102586675924397,
+    "f1_score_ci_lower": 0.4898804225220332,
+    "f1_score_ci_upper": 0.5297145349639139,
+    "roc_auc_mean": 0.7361608514345511,
+    "roc_auc_ci_lower": 0.720240265164824,
+    "roc_auc_ci_upper": 0.7499626253324568
+  }
+}
